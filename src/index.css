@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+@theme {
+  --font-poster: "Unbounded", "Space Grotesk", system-ui, sans-serif;
+  --font-emo: "Unbounded", "Space Grotesk", system-ui, sans-serif;
+  --font-y2k: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-pixel: "Space Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --bg-grunge: #141118;
+  --bg-matte: #1A1620;
+  --zine-paper: #EFE9DF;
+  --accent-purple: #8E6BC8;
+  --accent-magenta: #B82568;
+  --accent-pink: #E61E80;
+  --accent-green: #4EB83E;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #141118;
+  color: #EFE9DF;
+  font-family: var(--font-y2k);
+  overflow-x: clip;
+}
+
+/* Lapisan tekstur grain tipis tanpa blur raksasa agar ringan di layar HP */
+.zine-noise-layer {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23g)' opacity='0.55'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 160px 160px;
+}
+
+/* Pola titik halftone khas cetakan zine/risograph */
+.zine-halftone-dark {
+  background-image: radial-gradient(rgba(239, 233, 223, 0.085) 1.1px, transparent 1.1px);
+  background-size: 14px 14px;
+}
+
+.zine-paper-speckle {
+  background-color: #EFE9DF;
+  background-image:
+    radial-gradient(rgba(20, 17, 24, 0.055) 1px, transparent 1px),
+    radial-gradient(rgba(184, 37, 104, 0.04) 1px, transparent 1px);
+  background-position: 0 0, 7px 7px;
+  background-size: 14px 14px;
+}
+
+/* Selotip masking tape CSS transparan di sudut kertas zine */
+.masking-tape {
+  position: absolute;
+  width: 66px;
+  height: 20px;
+  backdrop-filter: none;
+  background: linear-gradient(
+    90deg,
+    rgba(239, 233, 223, 0.72) 0%,
+    rgba(239, 233, 223, 0.52) 50%,
+    rgba(239, 233, 223, 0.72) 100%
+  );
+  border-top: 1px dashed rgba(20, 17, 24, 0.16);
+  border-bottom: 1px dashed rgba(20, 17, 24, 0.16);
+  pointer-events: none;
+}
+
+/* Animasi burung terbang di belakang matahari (pure GPU transform) */
+@keyframes birdFlyRight {
+  0% {
+    transform: translate3d(-14vw, 3px, 0);
+  }
+  50% {
+    transform: translate3d(50vw, -4px, 0);
+  }
+  100% {
+    transform: translate3d(114vw, 2px, 0);
+  }
+}
+
+@keyframes birdFlyLeft {
+  0% {
+    transform: translate3d(114vw, -2px, 0);
+  }
+  50% {
+    transform: translate3d(50vw, 4px, 0);
+  }
+  100% {
+    transform: translate3d(-14vw, -3px, 0);
+  }
+}
+
+@keyframes wingBeatLeft {
+  0%,
+  100% {
+    transform: rotate(-16deg);
+  }
+  45% {
+    transform: rotate(15deg);
+  }
+}
+
+@keyframes wingBeatRight {
+  0%,
+  100% {
+    transform: rotate(16deg);
+  }
+  45% {
+    transform: rotate(-15deg);
+  }
+}
+
+.animate-bird-right {
+  animation-name: birdFlyRight;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform;
+}
+
+.animate-bird-left {
+  animation-name: birdFlyLeft;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform;
+}
+
+.animate-wing-left {
+  transform-box: view-box;
+  transform-origin: 31px 18px;
+  animation: wingBeatLeft 0.9s ease-in-out infinite;
+}
+
+.animate-wing-right {
+  transform-box: view-box;
+  transform-origin: 33px 18px;
+  animation: wingBeatRight 0.9s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-bird-right,
+  .animate-bird-left,
+  .animate-wing-left,
+  .animate-wing-right {
+    animation: none;
+  }
+}

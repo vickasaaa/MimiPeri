@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 155" fill="none">
+  <!-- Die-cut sticker border -->
+  <g stroke="#EFE9DF" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="16" y="16" width="188" height="116" rx="12" />
+    <path d="M50 132 C42 146 66 150 74 132" />
+  </g>
+  <!-- Loose tape ribbon -->
+  <path d="M48 128 C38 145 64 150 76 128" stroke="#141118" stroke-width="4" fill="none" />
+  <!-- Cassette shell -->
+  <rect x="16" y="16" width="188" height="116" rx="12" fill="#1A1620" stroke="#141118" stroke-width="4" />
+  <!-- Label top -->
+  <rect x="28" y="28" width="164" height="68" rx="6" fill="#EFE9DF" stroke="#141118" stroke-width="3" />
+  <rect x="28" y="28" width="164" height="18" rx="4" fill="#E61E80" />
+  <rect x="28" y="46" width="164" height="8" fill="#4EB83E" />
+  <!-- Doodle stars on label -->
+  <polygon points="44,32 46,37 51,37 47,40 48,45 44,42 40,45 41,40 37,37 42,37" fill="#FFF200" />
+  <polygon points="176,32 178,37 183,37 179,40 180,45 176,42 172,45 173,40 169,37 174,37" fill="#FFF200" />
+  <path d="M62 38 H158" stroke="#141118" stroke-width="2.5" stroke-dasharray="6 4" />
+  <!-- Tape reels window -->
+  <rect x="46" y="60" width="128" height="28" rx="8" fill="#141118" stroke="#141118" stroke-width="2" />
+  <circle cx="72" cy="74" r="10" fill="#EFE9DF" stroke="#8E6BC8" stroke-width="3" />
+  <circle cx="148" cy="74" r="10" fill="#EFE9DF" stroke="#8E6BC8" stroke-width="3" />
+  <circle cx="72" cy="74" r="3.5" fill="#141118" />
+  <circle cx="148" cy="74" r="3.5" fill="#141118" />
+  <rect x="92" y="67" width="36" height="14" rx="2" fill="#2A2434" />
+  <!-- Bottom trapezoid -->
+  <path d="M44 132 L54 106 H166 L176 132 Z" fill="#272130" stroke="#141118" stroke-width="3" stroke-linejoin="round" />
+  <circle cx="70" cy="120" r="4" fill="#EFE9DF" />
+  <circle cx="150" cy="120" r="4" fill="#EFE9DF" />
+  <circle cx="110" cy="117" r="4" fill="#E61E80" />
+</svg>

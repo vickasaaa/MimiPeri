@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 210" fill="none">
+  <!-- Die-cut sticker border -->
+  <g stroke="#EFE9DF" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M48 76 L38 22 L78 52 C88 48 102 48 112 52 L152 22 L142 76 C152 92 152 118 134 134 L144 184 L46 184 L56 134 C38 118 38 92 48 76 Z" />
+  </g>
+  <!-- Cat ears & head -->
+  <path d="M48 76 L38 22 L80 54 C90 50 100 50 110 54 L152 22 L142 76 C152 92 150 118 132 134 H58 C40 118 38 92 48 76 Z" fill="#1A1620" stroke="#141118" stroke-width="4" stroke-linejoin="round" />
+  <!-- Inner pink ears -->
+  <polygon points="48,62 46,35 68,54" fill="#E61E80" />
+  <polygon points="142,62 144,35 122,54" fill="#E61E80" />
+  <!-- Visible emo eye (right side) & frown -->
+  <ellipse cx="118" cy="96" rx="12" ry="10" fill="#EFE9DF" />
+  <circle cx="116" cy="97" r="5.5" fill="#4EB83E" />
+  <circle cx="116" cy="97" r="2.5" fill="#141118" />
+  <path d="M88 116 Q95 111 102 116" stroke="#EFE9DF" stroke-width="3" stroke-linecap="round" />
+  <!-- Swoopy emo bangs covering left eye -->
+  <path d="M44 74 C60 50 104 48 128 70 C108 70 88 86 78 108 C64 96 52 94 42 102 Z" fill="#2B2436" stroke="#141118" stroke-width="3.5" stroke-linejoin="round" />
+  <!-- Purple striped scarf & body -->
+  <path d="M56 132 H134 L144 184 H46 Z" fill="#8E6BC8" stroke="#141118" stroke-width="4" stroke-linejoin="round" />
+  <path d="M54 146 H136 M50 162 H140" stroke="#141118" stroke-width="7" />
+  <!-- Studded collar -->
+  <rect x="62" y="128" width="66" height="12" rx="5" fill="#E61E80" stroke="#141118" stroke-width="3" />
+  <circle cx="76" cy="134" r="2.5" fill="#EFE9DF" />
+  <circle cx="95" cy="134" r="2.5" fill="#EFE9DF" />
+  <circle cx="114" cy="134" r="2.5" fill="#EFE9DF" />
+</svg>

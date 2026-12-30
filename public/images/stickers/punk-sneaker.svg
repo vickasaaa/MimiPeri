@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 225 170" fill="none">
+  <!-- Die-cut sticker border -->
+  <g stroke="#EFE9DF" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M52 24 L112 22 L126 84 C150 94 188 100 202 122 L202 146 L28 146 L34 106 L52 24 Z" />
+  </g>
+  <!-- Canvas upper -->
+  <path d="M52 24 L112 22 L126 84 C150 94 188 100 202 122 L202 132 L32 132 L52 24 Z" fill="#1A1620" stroke="#141118" stroke-width="4" stroke-linejoin="round" />
+  <!-- Toe cap -->
+  <path d="M164 104 C186 108 200 116 202 132 H152 C152 118 156 108 164 104 Z" fill="#EFE9DF" stroke="#141118" stroke-width="3.5" stroke-linejoin="round" />
+  <!-- Rubber sole -->
+  <rect x="26" y="130" width="178" height="18" rx="6" fill="#EFE9DF" stroke="#141118" stroke-width="4" />
+  <path d="M28 139 H202" stroke="#141118" stroke-width="2.5" />
+  <!-- Ankle star patch -->
+  <circle cx="80" cy="64" r="18" fill="#EFE9DF" stroke="#141118" stroke-width="3" />
+  <polygon points="80,50 84,59 94,60 86,66 88,76 80,71 72,76 74,66 66,60 76,59" fill="#55C542" stroke="#141118" stroke-width="2" />
+  <!-- White laces -->
+  <g stroke="#EFE9DF" stroke-width="4.5" stroke-linecap="round">
+    <path d="M110 34 L126 40" />
+    <path d="M114 52 L132 58" />
+    <path d="M118 70 L138 76" />
+    <path d="M124 88 L146 94" />
+  </g>
+</svg>

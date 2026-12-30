@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 140" fill="none">
+  <defs>
+    <pattern id="band-check" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#141118" />
+      <rect x="8" width="8" height="8" fill="#EFE9DF" />
+      <rect y="8" width="8" height="8" fill="#EFE9DF" />
+      <rect x="8" y="8" width="8" height="8" fill="#141118" />
+    </pattern>
+  </defs>
+  <g transform="rotate(-14 110 70)">
+    <!-- Die-cut sticker border -->
+    <rect x="18" y="34" width="184" height="72" rx="36" fill="#EFE9DF" stroke="#EFE9DF" stroke-width="10" />
+    <!-- Bandage shell -->
+    <rect x="18" y="34" width="184" height="72" rx="36" fill="#E61E80" stroke="#141118" stroke-width="4" />
+    <!-- Checker ends clipped inside capsule -->
+    <path d="M54 34 H72 V106 H54 A36 36 0 0 1 54 34 Z" fill="url(#band-check)" stroke="#141118" stroke-width="3" />
+    <path d="M148 34 H166 A36 36 0 0 1 166 106 H148 Z" fill="url(#band-check)" stroke="#141118" stroke-width="3" />
+    <!-- Center pad & hearts -->
+    <rect x="78" y="42" width="64" height="56" rx="8" fill="#FF79C6" stroke="#141118" stroke-width="3" />
+    <path d="M110 83 C110 83 96 73 96 64 C96 59 100 56 105 59 C108 61 110 64 110 64 C110 64 112 61 115 59 C120 56 124 59 124 64 C124 73 110 83 110 83 Z" fill="#141118" />
+    <!-- Tiny perforation dots -->
+    <g fill="#141118" opacity="0.55">
+      <circle cx="88" cy="52" r="2" />
+      <circle cx="132" cy="52" r="2" />
+      <circle cx="88" cy="88" r="2" />
+      <circle cx="132" cy="88" r="2" />
+    </g>
+  </g>
+</svg>

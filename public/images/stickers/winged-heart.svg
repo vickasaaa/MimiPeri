@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none">
+  <!-- Die-cut sticker border -->
+  <g stroke="#EFE9DF" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M84 62 C56 30 24 22 14 38 C24 52 38 56 54 62 C32 62 18 72 22 86 C36 86 52 82 68 80 C44 90 36 102 44 112 C60 106 72 96 86 88 Z" />
+    <path d="M156 62 C184 30 216 22 226 38 C216 52 202 56 186 62 C208 62 222 72 218 86 C204 86 188 82 172 80 C196 90 204 102 196 112 C180 106 168 96 154 88 Z" />
+    <path d="M120 138 C120 138 66 104 66 64 C66 42 84 28 102 36 C112 40 120 52 120 52 C120 52 128 40 138 36 C156 28 174 42 174 64 C174 104 120 138 120 138 Z" />
+  </g>
+  <!-- Left & right emo wings -->
+  <path d="M84 62 C56 30 24 22 14 38 C24 52 38 56 54 62 C32 62 18 72 22 86 C36 86 52 82 68 80 C44 90 36 102 44 112 C60 106 72 96 86 88 Z" fill="#1A1620" stroke="#141118" stroke-width="4" stroke-linejoin="round" />
+  <path d="M156 62 C184 30 216 22 226 38 C216 52 202 56 186 62 C208 62 222 72 218 86 C204 86 188 82 172 80 C196 90 204 102 196 112 C180 106 168 96 154 88 Z" fill="#1A1620" stroke="#141118" stroke-width="4" stroke-linejoin="round" />
+  <!-- Wing highlight stripes -->
+  <path d="M36 42 L68 62 M34 74 L68 74" stroke="#8E6BC8" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M204 42 L172 62 M206 74 L172 74" stroke="#8E6BC8" stroke-width="2.5" stroke-linecap="round" />
+  <!-- Crimson heart -->
+  <path d="M120 138 C120 138 66 104 66 64 C66 42 84 28 102 36 C112 40 120 52 120 52 C120 52 128 40 138 36 C156 28 174 42 174 64 C174 104 120 138 120 138 Z" fill="#B82568" stroke="#141118" stroke-width="4.5" stroke-linejoin="round" />
+  <!-- Glossy sheen & punk stitches -->
+  <path d="M84 54 C84 46 92 42 98 44" stroke="#FF85B8" stroke-width="4" stroke-linecap="round" />
+  <path d="M104 88 L138 72 M112 72 L118 88 M126 68 L132 82" stroke="#141118" stroke-width="3" stroke-linecap="round" />
+  <!-- Metallic studs -->
+  <circle cx="94" cy="100" r="3.5" fill="#EFE9DF" stroke="#141118" stroke-width="1.5" />
+  <circle cx="146" cy="96" r="3.5" fill="#EFE9DF" stroke="#141118" stroke-width="1.5" />
+</svg>

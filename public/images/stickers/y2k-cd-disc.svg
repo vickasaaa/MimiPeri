@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <linearGradient id="cd-holo" x1="20" y1="20" x2="180" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D4CEEC" />
+      <stop offset="32%" stop-color="#8EDAF0" />
+      <stop offset="65%" stop-color="#F8A8D8" />
+      <stop offset="100%" stop-color="#8E6BC8" />
+    </linearGradient>
+  </defs>
+  <!-- Die-cut sticker border -->
+  <circle cx="100" cy="100" r="82" fill="#EFE9DF" stroke="#EFE9DF" stroke-width="10" />
+  <!-- Disc body -->
+  <circle cx="100" cy="100" r="82" fill="url(#cd-holo)" stroke="#141118" stroke-width="4" />
+  <!-- Iridescent specular wedges -->
+  <path d="M100 100 L38 44 A80 80 0 0 1 92 20 Z" fill="#FFF200" opacity="0.4" />
+  <path d="M100 100 L162 156 A80 80 0 0 1 108 180 Z" fill="#E61E80" opacity="0.35" />
+  <path d="M100 100 L152 38 A80 80 0 0 1 178 96 Z" fill="#FFFFFF" opacity="0.38" />
+  <!-- Sharpie doodle marks -->
+  <path d="M46 112 L62 128 M62 112 L46 128" stroke="#141118" stroke-width="3.5" stroke-linecap="round" />
+  <polygon points="148,54 152,64 162,65 154,72 156,82 148,77 140,82 142,72 134,65 144,64" fill="#141118" />
+  <path d="M62 52 Q88 38 118 46" stroke="#141118" stroke-width="3" stroke-linecap="round" fill="none" />
+  <path d="M98 156 C98 156 84 146 84 138 C84 133 88 130 93 133 C96 135 98 138 98 138 C98 138 100 135 103 133 C108 130 112 133 112 138 C112 146 98 156 98 156 Z" fill="#E61E80" stroke="#141118" stroke-width="2.5" />
+  <!-- Center spindle ring -->
+  <circle cx="100" cy="100" r="26" fill="#EFE9DF" stroke="#141118" stroke-width="3" opacity="0.88" />
+  <circle cx="100" cy="100" r="12" fill="#141118" />
+</svg>

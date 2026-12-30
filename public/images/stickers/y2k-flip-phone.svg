@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 220" fill="none">
+  <!-- Die-cut sticker border -->
+  <g stroke="#EFE9DF" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="44" y="18" width="92" height="176" rx="20" />
+    <path d="M122 18 V6" />
+    <circle cx="122" cy="6" r="5" />
+    <path d="M134 52 C148 56 154 70 150 86" />
+    <polygon points="150,94 154,104 164,106 156,113 158,123 149,118 140,123 142,113 134,106 144,104" />
+  </g>
+  <!-- Antenna & star charm -->
+  <path d="M122 22 V6" stroke="#141118" stroke-width="6" stroke-linecap="round" />
+  <circle cx="122" cy="6" r="5" fill="#FF6EC7" stroke="#141118" stroke-width="3" />
+  <path d="M134 52 C148 56 154 70 150 88" stroke="#141118" stroke-width="3" stroke-dasharray="3 3" />
+  <polygon points="150,94 154,104 164,106 156,113 158,123 149,118 140,123 142,113 134,106 144,104" fill="#FFF200" stroke="#141118" stroke-width="3" stroke-linejoin="round" />
+  <!-- Phone top shell -->
+  <rect x="46" y="18" width="88" height="86" rx="18" fill="#E61E80" stroke="#141118" stroke-width="4" />
+  <rect x="56" y="28" width="68" height="58" rx="10" fill="#1A1620" stroke="#141118" stroke-width="3" />
+  <!-- Screen pixel heart & bars -->
+  <path d="M90 69 C90 69 74 59 74 49 C74 43 79 39 84 42 C87 44 90 48 90 48 C90 48 93 44 96 42 C101 39 106 43 106 49 C106 59 90 69 90 69 Z" fill="#FF79C6" />
+  <rect x="63" y="34" width="4" height="8" fill="#4EB83E" />
+  <rect x="69" y="32" width="4" height="10" fill="#4EB83E" />
+  <circle cx="113" cy="36" r="3" fill="#FFF200" />
+  <!-- Silver hinge -->
+  <rect x="42" y="96" width="96" height="14" rx="7" fill="#D4D0DC" stroke="#141118" stroke-width="4" />
+  <!-- Bottom keypad shell -->
+  <rect x="46" y="106" width="88" height="88" rx="18" fill="#FF4DA6" stroke="#141118" stroke-width="4" />
+  <circle cx="90" cy="126" r="10" fill="#EFE9DF" stroke="#141118" stroke-width="3" />
+  <circle cx="90" cy="126" r="4" fill="#8E6BC8" />
+  <!-- Keypad buttons -->
+  <g fill="#EFE9DF" stroke="#141118" stroke-width="2">
+    <rect x="58" y="144" width="16" height="9" rx="4" />
+    <rect x="82" y="144" width="16" height="9" rx="4" />
+    <rect x="106" y="144" width="16" height="9" rx="4" />
+    <rect x="58" y="158" width="16" height="9" rx="4" />
+    <rect x="82" y="158" width="16" height="9" rx="4" />
+    <rect x="106" y="158" width="16" height="9" rx="4" />
+    <rect x="58" y="172" width="16" height="9" rx="4" />
+    <rect x="82" y="172" width="16" height="9" rx="4" />
+    <rect x="106" y="172" width="16" height="9" rx="4" />
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 190" fill="none">
+  <!-- Die-cut sticker border -->
+  <g stroke="#EFE9DF" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M40 44 H84 V58 H126 V44 H170 V100 H152 V120 H134 V140 H116 V158 H94 V140 H76 V120 H58 V100 H40 Z" />
+    <polygon points="148,14 108,82 138,82 114,166 176,72 142,72" />
+  </g>
+  <!-- Stepped Y2K pixel heart -->
+  <path
+    d="M40 44 H84 V58 H126 V44 H170 V100 H152 V120 H134 V140 H116 V158 H94 V140 H76 V120 H58 V100 H40 Z"
+    fill="#E61E80"
+    stroke="#141118"
+    stroke-width="4.5"
+    stroke-linejoin="round"
+  />
+  <!-- Pixel highlight -->
+  <rect x="54" y="58" width="14" height="14" fill="#EFE9DF" />
+  <rect x="54" y="72" width="14" height="14" fill="#FF85C8" />
+  <!-- Acid green lightning bolt -->
+  <polygon
+    points="148,14 108,82 138,82 114,166 176,72 142,72"
+    fill="#55C542"
+    stroke="#141118"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+</svg>

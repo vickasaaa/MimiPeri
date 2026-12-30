@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 170" fill="none">
+  <defs>
+    <pattern id="punk-check" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#141118" />
+      <rect x="10" width="10" height="10" fill="#EFE9DF" />
+      <rect y="10" width="10" height="10" fill="#EFE9DF" />
+      <rect x="10" y="10" width="10" height="10" fill="#141118" />
+    </pattern>
+  </defs>
+  <!-- Die-cut sticker border -->
+  <g stroke="#EFE9DF" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M105 70 L32 22 C18 38 18 76 32 96 L105 70 Z" />
+    <path d="M105 70 L178 22 C192 38 192 76 178 96 L105 70 Z" />
+    <path d="M98 78 L58 144 L86 140 L105 84 Z" />
+    <path d="M112 78 L152 144 L124 140 L105 84 Z" />
+    <rect x="88" y="50" width="34" height="36" rx="10" />
+  </g>
+  <!-- Tails -->
+  <path d="M98 78 L58 144 L86 140 L105 84 Z" fill="url(#punk-check)" stroke="#141118" stroke-width="4" stroke-linejoin="round" />
+  <path d="M112 78 L152 144 L124 140 L105 84 Z" fill="url(#punk-check)" stroke="#141118" stroke-width="4" stroke-linejoin="round" />
+  <!-- Loops -->
+  <path d="M105 70 L32 22 C18 38 18 76 32 96 L105 70 Z" fill="url(#punk-check)" stroke="#141118" stroke-width="4" stroke-linejoin="round" />
+  <path d="M105 70 L178 22 C192 38 192 76 178 96 L105 70 Z" fill="url(#punk-check)" stroke="#141118" stroke-width="4" stroke-linejoin="round" />
+  <!-- Hot pink center knot -->
+  <rect x="88" y="50" width="34" height="36" rx="10" fill="#E61E80" stroke="#141118" stroke-width="4" />
+  <!-- Tiny safety pin accent -->
+  <g transform="rotate(24 156 118)">
+    <rect x="138" y="112" width="34" height="10" rx="5" fill="#D4D0DC" stroke="#141118" stroke-width="2.5" />
+    <circle cx="143" cy="117" r="2.5" fill="#141118" />
+  </g>
+</svg>
